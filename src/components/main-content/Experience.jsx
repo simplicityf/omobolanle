@@ -116,7 +116,7 @@ const Experience = () => {
         image={fastbuka}
         title="Mid-level Software Engineer"
         company="Choppaddi"
-        date="October 2025 - November 2026"
+        date="October 2025 - December 2026"
         bullets={[
           "Contributed to a comprehensive full-stack food delivery ecosystem spanning customer-facing apps, rider management, vendor portals, and CMS administration.",
           "Implemented server-side architecture with RESTful APIs and real-time integration for order tracking, authentication flows, dynamic menu management, and multi-vendor coordination.",
@@ -127,6 +127,11 @@ const Experience = () => {
           {
             label: "NextJS/Typescript",
             colorScheme: "yellow",
+            borderRadius: "full",
+          },
+         {
+            label: "GO",
+            colorScheme: "blue",
             borderRadius: "full",
           },
           {
@@ -274,7 +279,7 @@ const Experience = () => {
 
       <ExperienceItem
         image={getwater}
-        title="Co-founder & CTO"
+        title="Tech Lead"
         company="Driink Water"
         date="Jan 2025 - present"
         bullets={[
