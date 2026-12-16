@@ -178,7 +178,7 @@ const Experience = () => {
 
       <ExperienceItem
         image={martha}
-        title="Software Engineer Intern (SIWES Purpose)"
+        title="Software Engineer (Contract)"
         company="Cognito System"
         date="February 2026 - July 2026"
         bullets={[
